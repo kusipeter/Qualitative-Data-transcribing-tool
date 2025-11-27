@@ -1,0 +1,7 @@
+{
+  "name": "QualiScribe AI",
+  "description": "A comprehensive qualitative research tool for transcribing, coding, and analyzing interviews using advanced Gemini models.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
